@@ -1,0 +1,67 @@
+Personal Portfolio Website - Nethmini Chathurya
+
+This is a modern, responsive personal portfolio website built to showcase my skills, projects, and contact information as a Frontend Developer.
+
+Technologies Used:
+	HTML5: Page structure and semantic markup
+	CSS3: Custom styling, animations, and CSS variables
+	Bootstrap 5.3.3: Responsive grid, navbar, and utility classes
+	JavaScript (Vanilla): Scroll effects, animations, form handling
+
+
+Features:
+
+Layout & Structure:
+	Fixed navigation bar with smooth scroll-to-section links
+	Clearly defined sections
+	Sticky scroll-to-top button that appears after scrolling 300px
+	Footer with additional info
+
+Navbar:
+	Responsive collapsible navbar using Bootstrap's navbar-expand-lg
+	Active link highlighting based on the current scroll position
+	Frosted-glass blur effect on scroll using backdrop-filter
+	Underline animation on nav link hover
+
+Hero Section:
+	Animated a badge.
+	Profile picture animations.
+	Call-to-action buttons.
+
+About Section:
+	Personal bio and contact details with icons
+	Interest/tag pills (UI Design, Web Dev, Open Source, Problem Solving)
+	Animated skill progress bars that fill when scrolled into view using "IntersectionObserver"
+
+Projects Section:
+	Two project cards in a responsive two-column grid with emoji thumbnail, title, description, tech tags, and GitHub source link and hover effect
+	
+
+Contact Section:
+	Contact info cards with icon boxes
+	Social media buttons
+	Contact form with fields for Name, Email, Subject, and Message
+	Client-side validation — alerts if required fields are empty
+	Submit button changes to "Message Sent!" with a green color for 3 seconds, then resets
+
+Responsiveness:
+	Fully responsive across mobile, tablet, and desktop using Bootstrap's grid system
+	Hero section reorders — profile image moves above text on mobile (order-1 / order-2)
+	Skills grid uses col-6 for a two-column layout on all screen sizes
+	Navbar collapses into a hamburger menu on smaller screens
+
+Animations & Effects:
+	Scroll-reveal animation on all major sections using "IntersectionObserver" and CSS transitions
+	Skill bars animate width from 0% to target value on scroll
+	CSS keyframe animations: blinking dot, spinning profile ring
+	Smooth hover transitions on buttons, cards, nav links, and social buttons
+
+
+Project Structure:
+
+Portfolio/
+	index.html
+	css/style.css
+	js/script.js
+	images/Nethmini.jpg
+
